@@ -1,6 +1,6 @@
 # labs-web-biblioteca-api
 
-#Como Rodar O Projeto?
+# Como Rodar O Projeto?
 # 1. Instalar as dependências do PHP
 composer install
 
